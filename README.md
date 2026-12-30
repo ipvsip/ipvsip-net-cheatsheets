@@ -2,12 +2,15 @@
 
 Quick, vendor-neutral reference tables for developers, sysadmins, and self-hosters. All **48 browser-local calculators & utilities** live at **[ipvsip.com](https://ipvsip.com/)** — zero ad trackers, no login required, plus `curl https://ipvsip.com/` (plain-text IP) and `curl https://ipvsip.com/json` (compact IP + country + ASN JSON).
 
+Live on Product Hunt today (Dec 30, 2026): https://www.producthunt.com/products/ipvsip?launch=ipvsip
+
 ## Original First-Party Benchmarks & Open Facts Dataset (2026-12-30)
 
 All benchmarks below were measured directly on IPvsIP's live production 2 vCPU / 1 GB RAM Los Angeles KVM host (`ipvsip.com`) or derived from daily-synced official provider JSON APIs:
 
 | Benchmark / Dataset | Key Empirical Result | Direct Reference |
 | :--- | :--- | :--- |
+| **Automated Live VPS Observatory** | Daily tracking of **92 official VPS SKUs** (BandwagonHost 76, Vultr 12, Linode 4) for stock & price moves + daily 7-resolver UDP DNS latency + 7-city TCP/TLS 1.3 medians + 1 GB RAM telemetry (~326 MB used across 180 pages) | [Live Observatory](https://ipvsip.com/benchmarks/) · [Open JSON Feed](https://ipvsip.com/v1/benchmarks/live/) |
 | **1 GB RAM Production VPS Footprint** | 179 static pages + Nginx HTTP/2 + Django SQLite WAL + 6in4 IPv6 runs in **~308–347 MB steady-state RAM** (~66%–70% headroom) | [1 GB VPS Cost & RAM Benchmark](https://ipvsip.com/guides/real-1gb-vps-production-cost-benchmark/) |
 | **US West Global TCP & TLS 1.3 Latency** | 5-run medians: LAX `1.9 / 9.4 ms`, EWR `58.8 / 130.2 ms`, NRT `109.5 / 223.8 ms`, LHR `129.9 / 269.1 ms`, SYD `139.7 / 285.3 ms`, FRA `148.3 / 301.6 ms`, SGP `166.6 / 341.4 ms` | [Global TLS 1.3 Latency Study](https://ipvsip.com/guides/us-west-vps-global-tls-latency-benchmark/) |
 | **Public DNS Resolver UDP Latency (LA)** | 7-run UDP port-53 medians: OpenDNS `0.82 ms`, Quad9 IPv6 (6in4) `1.67 ms`, Quad9 IPv4 `1.90 ms`, Google `2.16 ms`, Cloudflare `2.22 ms` | [Public DNS Latency Benchmark](https://ipvsip.com/guides/public-dns-resolver-latency-benchmark/) |
