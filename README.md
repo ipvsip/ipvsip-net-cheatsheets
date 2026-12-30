@@ -1,6 +1,6 @@
 # Network, DNS, Linux Ops & Cloud Cost Cheat Sheets
 
-Quick, vendor-neutral reference tables for developers, sysadmins, and self-hosters. All **72 browser-local calculators & utilities** live at **[ipvsip.com](https://ipvsip.com/)** — zero ad trackers, no login required, plus `curl https://ipvsip.com/` (plain-text IP) and `curl https://ipvsip.com/json` (compact IP + country + ASN JSON).
+Quick, vendor-neutral reference tables for developers, sysadmins, and self-hosters. All **76 browser-local calculators & utilities** across **210 static pages** live at **[ipvsip.com](https://ipvsip.com/)** — zero ad trackers, no login required, plus `curl https://ipvsip.com/` (plain-text IP) and `curl https://ipvsip.com/json` (compact IP + country + ASN JSON).
 
 Live on Product Hunt today (Dec 30, 2026): https://www.producthunt.com/products/ipvsip?launch=ipvsip
 
@@ -10,16 +10,17 @@ All benchmarks below were measured directly on IPvsIP's live production 2 vCPU /
 
 | Benchmark / Dataset | Key Empirical Result | Direct Reference |
 | :--- | :--- | :--- |
-| **Automated Live VPS Observatory** | Daily tracking across **4 official cloud APIs / 126 live SKUs** (adding **AWS Lightsail** IPv4 vs IPv6-only bundles alongside BandwagonHost, Vultr & Linode) for stock & price moves + daily 7-resolver UDP DNS latency + 7-city TCP/TLS 1.3 medians + 1 GB RAM telemetry (200 static pages) | [Live Observatory](https://ipvsip.com/benchmarks/) · [Open JSON Feed](https://ipvsip.com/v1/benchmarks/live/) |
+| **Automated Live VPS Observatory** | Daily tracking across **4 official cloud APIs / 126 live SKUs** (adding **AWS Lightsail** IPv4 vs IPv6-only bundles alongside BandwagonHost, Vultr & Linode) for stock & price moves + daily 7-resolver UDP DNS latency + 7-city TCP/TLS 1.3 medians + 1 GB RAM telemetry (210 static pages) | [Live Observatory](https://ipvsip.com/benchmarks/) · [Open JSON Feed](https://ipvsip.com/v1/benchmarks/live/) |
 | **1 GB RAM Production VPS Footprint** | 179 static pages + Nginx HTTP/2 + Django SQLite WAL + 6in4 IPv6 runs in **~308–347 MB steady-state RAM** (~66%–70% headroom) | [1 GB VPS Cost & RAM Benchmark](https://ipvsip.com/guides/real-1gb-vps-production-cost-benchmark/) |
 | **US West Global TCP & TLS 1.3 Latency** | 5-run medians: LAX `1.9 / 9.4 ms`, EWR `58.8 / 130.2 ms`, NRT `109.5 / 223.8 ms`, LHR `129.9 / 269.1 ms`, SYD `139.7 / 285.3 ms`, FRA `148.3 / 301.6 ms`, SGP `166.6 / 341.4 ms` | [Global TLS 1.3 Latency Study](https://ipvsip.com/guides/us-west-vps-global-tls-latency-benchmark/) |
 | **Public DNS Resolver UDP Latency (LA)** | 7-run UDP port-53 medians: OpenDNS `0.82 ms`, Quad9 IPv6 (6in4) `1.67 ms`, Quad9 IPv4 `1.90 ms`, Google `2.16 ms`, Cloudflare `2.22 ms` | [Public DNS Latency Benchmark](https://ipvsip.com/guides/public-dns-resolver-latency-benchmark/) |
 | **48-Plan Live VPS $/GB RAM Study** | Annual KVM averages **`$4.17/GB RAM/mo`** (snapshots incl.) vs hourly cloud **`$5.00–$6.00/GB RAM/mo`** (with 20% auto-backups) | [48-Plan VPS $/GB Study](https://ipvsip.com/guides/vps-price-per-gb-ram-24-month-study/) |
 | **1 GB Xeon KVM SQLite WAL & OpenSSL Speed** | **`129,211` batch rows/s**, `4,389` commits/s, `36,451` indexed reads/s, `AES-256-GCM 672.19 MB/s`, Nginx HTTP/2 `21–24 ms` median | [SQLite WAL & Nginx Benchmark](https://ipvsip.com/guides/sqlite-wal-nginx-1gb-vps-throughput-benchmark/) |
-| **Machine-Readable Facts & AI Feeds** | **56 verified facts**, **72 browser-local tools**, **28/28 hosting comparisons**, **64 field guides**, **200 static pages** | [`/facts.json`](https://ipvsip.com/facts.json) · [`/llms.txt`](https://ipvsip.com/llms.txt) · [`/llms-full.txt`](https://ipvsip.com/llms-full.txt) |
+| **Machine-Readable Facts & AI Feeds** | **66 verified facts**, **76 browser-local tools**, **28/28 hosting comparisons**, **70 field guides**, **210 static pages** | [`/facts.json`](https://ipvsip.com/facts.json) · [`/llms.txt`](https://ipvsip.com/llms.txt) · [`/llms-full.txt`](https://ipvsip.com/llms-full.txt) |
 
 - Deep-dive VPS & Linux hardening reference in this repo: **[`vps-cost-and-linux-hardening-cheatsheet.md`](./vps-cost-and-linux-hardening-cheatsheet.md)**
-- Interactive 72-tool browser-local toolkit (zero trackers, zero cookies): **[https://ipvsip.com/tools/](https://ipvsip.com/tools/)**
+- Interactive 76-tool browser-local toolkit (zero trackers, zero cookies): **[https://ipvsip.com/tools/](https://ipvsip.com/tools/)**
+- New server & network sizing tools: WordPress PHP worker sizer, Docker memory limit planner, WireGuard peer subnet planner & HTTP `Cache-Control` builder
 - Live 48-plan catalog & 28/28 head-to-head hosting comparisons: **[https://ipvsip.com/compare/hosting/](https://ipvsip.com/compare/hosting/)**
 
 ## 1. IPv6 `/48` Subnetting Reference
