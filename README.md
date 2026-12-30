@@ -23,6 +23,13 @@ All benchmarks below were measured directly on IPvsIP's live production 2 vCPU /
 - New server & network sizing tools: WordPress PHP worker sizer, Docker memory limit planner, WireGuard peer subnet planner & HTTP `Cache-Control` builder
 - Live 48-plan catalog & 28/28 head-to-head hosting comparisons: **[https://ipvsip.com/compare/hosting/](https://ipvsip.com/compare/hosting/)**
 
+### Run this benchmark on your own VPS
+
+Run [`vps-dns-tls-benchmark.py`](./vps-dns-tls-benchmark.py) (zero-dependency Python 3 stdlib, MIT) to compare your host against [ipvsip.com/benchmarks/](https://ipvsip.com/benchmarks/):
+```bash
+curl -sL https://raw.githubusercontent.com/ipvsip/ipvsip-net-cheatsheets/main/vps-dns-tls-benchmark.py | python3
+```
+
 ## 1. IPv6 `/48` Subnetting Reference
 
 | Prefix | Borrowed Bits | Subnets in a `/48` | Typical Use |
