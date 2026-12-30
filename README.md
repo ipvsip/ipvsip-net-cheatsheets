@@ -2,6 +2,22 @@
 
 Quick, vendor-neutral reference tables for developers, sysadmins, and self-hosters. All **48 browser-local calculators & utilities** live at **[ipvsip.com](https://ipvsip.com/)** — zero ad trackers, no login required, plus `curl https://ipvsip.com/` (plain-text IP) and `curl https://ipvsip.com/json` (compact IP + country + ASN JSON).
 
+## Original First-Party Benchmarks & Open Facts Dataset (2026-12-30)
+
+All benchmarks below were measured directly on IPvsIP's live production 2 vCPU / 1 GB RAM Los Angeles KVM host (`ipvsip.com`) or derived from daily-synced official provider JSON APIs:
+
+| Benchmark / Dataset | Key Empirical Result | Direct Reference |
+| :--- | :--- | :--- |
+| **1 GB RAM Production VPS Footprint** | 179 static pages + Nginx HTTP/2 + Django SQLite WAL + 6in4 IPv6 runs in **~308–347 MB steady-state RAM** (~66%–70% headroom) | [1 GB VPS Cost & RAM Benchmark](https://ipvsip.com/guides/real-1gb-vps-production-cost-benchmark/) |
+| **US West Global TCP & TLS 1.3 Latency** | 5-run medians: LAX `1.9 / 9.4 ms`, EWR `58.8 / 130.2 ms`, NRT `109.5 / 223.8 ms`, LHR `129.9 / 269.1 ms`, SYD `139.7 / 285.3 ms`, FRA `148.3 / 301.6 ms`, SGP `166.6 / 341.4 ms` | [Global TLS 1.3 Latency Study](https://ipvsip.com/guides/us-west-vps-global-tls-latency-benchmark/) |
+| **Public DNS Resolver UDP Latency (LA)** | 7-run UDP port-53 medians: OpenDNS `0.82 ms`, Quad9 IPv6 (6in4) `1.67 ms`, Quad9 IPv4 `1.90 ms`, Google `2.16 ms`, Cloudflare `2.22 ms` | [Public DNS Latency Benchmark](https://ipvsip.com/guides/public-dns-resolver-latency-benchmark/) |
+| **48-Plan Live VPS $/GB RAM Study** | Annual KVM averages **`$4.17/GB RAM/mo`** (snapshots incl.) vs hourly cloud **`$5.00–$6.00/GB RAM/mo`** (with 20% auto-backups) | [48-Plan VPS $/GB Study](https://ipvsip.com/guides/vps-price-per-gb-ram-24-month-study/) |
+| **Machine-Readable Facts & AI Feeds** | **42 verified facts**, **64 browser-local tools**, **24 hosting battles**, **56 field guides** | [`/facts.json`](https://ipvsip.com/facts.json) · [`/llms.txt`](https://ipvsip.com/llms.txt) · [`/llms-full.txt`](https://ipvsip.com/llms-full.txt) |
+
+- Deep-dive VPS & Linux hardening reference in this repo: **[`vps-cost-and-linux-hardening-cheatsheet.md`](./vps-cost-and-linux-hardening-cheatsheet.md)**
+- Interactive 64-tool browser-local toolkit (zero trackers, zero cookies): **[https://ipvsip.com/tools/](https://ipvsip.com/tools/)**
+- Live 48-plan catalog & 24 head-to-head hosting comparisons: **[https://ipvsip.com/compare/hosting/](https://ipvsip.com/compare/hosting/)**
+
 ## 1. IPv6 `/48` Subnetting Reference
 
 | Prefix | Borrowed Bits | Subnets in a `/48` | Typical Use |
